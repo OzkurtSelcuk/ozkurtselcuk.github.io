@@ -233,3 +233,11 @@ html.js .reveal.in { opacity: 1; transform: none; }
   html.js .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Sertifika doğrulama linkleri */
+.cert-list a { display: flex; flex-direction: column; text-decoration: none; color: var(--muted); }
+.cert-list a > span:first-child { transition: color .15s; }
+.cert-list .verify { font-size: 12.5px; color: var(--faint); transition: color .15s; }
+.cert-list a:hover > span:first-child { color: var(--text); }
+.cert-list a:hover .verify { color: var(--accent); }
+.cert-list li { margin-bottom: 10px; }
