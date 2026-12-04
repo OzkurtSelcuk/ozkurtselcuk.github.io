@@ -2,15 +2,23 @@
 <html lang="tr" data-lang="tr">
 <head>
   <meta charset="utf-8">
+  <script>
+    // Portfolyo Vercel'e taşındı: eski GitHub Pages adresine gelenleri yeni adrese gönder
+    if (location.hostname === 'ozkurtselcuk.github.io') {
+      location.replace('https://selcukozkurt.vercel.app/' + location.search + location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Selçuk Özkurt — Junior Backend Developer</title>
   <meta name="description" content="Selçuk Özkurt: Node.js, TypeScript ve PostgreSQL ile backend geliştirme. Projeler: BlindTrade, Nereyiz.">
   <meta name="author" content="Selçuk Özkurt">
+  <link rel="canonical" href="https://selcukozkurt.vercel.app/">
+  <meta property="og:url" content="https://selcukozkurt.vercel.app/">
   <meta name="theme-color" content="#0d1117">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Selçuk Özkurt — Junior Backend Developer">
   <meta property="og:description" content="Node.js, TypeScript ve PostgreSQL ile kuralları sunucuda çalışan uygulamalar. Projeler: BlindTrade, Nereyiz.">
-  <meta property="og:image" content="https://ozkurtselcuk.github.io/img/og.png">
+  <meta property="og:image" content="https://selcukozkurt.vercel.app/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">

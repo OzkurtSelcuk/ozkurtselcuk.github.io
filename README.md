@@ -2,7 +2,7 @@
 
 Junior backend geliştirici olarak kişisel portfolyo sitem. Projelerimi, deneyimimi ve iletişim bilgilerimi tek sayfada toplar.
 
-🌐 **Canlı:** https://ozkurtselcuk.github.io/ · English: https://ozkurtselcuk.github.io/?lang=en
+🌐 **Canlı:** https://selcukozkurt.vercel.app/ · English: https://selcukozkurt.vercel.app/?lang=en
 
 ![Önizleme](img/og.png)
 
@@ -36,7 +36,9 @@ Sonra tarayıcıda http://localhost:8000 adresini aç. (Ya da `index.html` dosya
 
 ## Yayın
 
-`main` dalına yapılan her gönderim GitHub Pages tarafından otomatik yayınlanır. Repo adı `ozkurtselcuk.github.io` olduğu için site kullanıcı adının kök adresinde açılır.
+`main` dalına yapılan her gönderim Vercel tarafından otomatik yayınlanır: https://selcukozkurt.vercel.app/
+
+Eski adres `ozkurtselcuk.github.io` (GitHub Pages) da açık kalır ve ziyaretçiyi Vercel adresine yönlendirir. Böylece daha önce paylaşılmış linkler kırılmaz. Aynı kullanıcı altındaki diğer projeler (`/nereyiz/`, `/blindtrade/`) kendi repolarından yayınlandığı için bu yönlendirmeden etkilenmez.
 
 ## İletişim
 
