@@ -1,0 +1,44 @@
+# Selçuk Özkurt — Portfolyo
+
+Junior backend geliştirici olarak kişisel portfolyo sitem. Projelerimi, deneyimimi ve iletişim bilgilerimi tek sayfada toplar.
+
+🌐 **Canlı:** https://ozkurtselcuk.github.io/ · English: https://ozkurtselcuk.github.io/?lang=en
+
+![Önizleme](img/og.png)
+
+## İçerik
+
+- **Projeler:** [BlindTrade](https://github.com/OzkurtSelcuk/blindtrade) (sunucuda çalışan oyun motoru, kimlik doğrulama, 46 test) ve [Nereyiz?](https://github.com/OzkurtSelcuk/nereyiz) (sunucuda süre ölçen hile koruması, günlük meydan okuma)
+- **Deneyim:** stajlar
+- **Yetenekler:** diller, backend, konular ve araçlar
+- **İki dil:** Türkçe / English. Sağ üstteki düğmeyle ya da adrese `?lang=en` ekleyerek değişir; seçim tarayıcıda hatırlanır.
+
+## Teknik
+
+Çerçeve (framework) ve derleme adımı yok: sade HTML, CSS ve JavaScript.
+
+| Dosya | Görevi |
+|---|---|
+| `index.html` | Sayfanın tamamı. Her metnin Türkçe ve İngilizcesi yan yana durur (`data-l="tr"` / `data-l="en"`). |
+| `style.css` | Görünüm. Seçili dilde olmayan metinleri CSS gizler; mobil uyumlu. |
+| `script.js` | Dil seçimi (adres parametresi → kayıtlı tercih → Türkçe). |
+| `img/` | Proje ekran görüntüleri, paylaşım önizleme görseli (`og.png`) ve sekme simgesi. |
+
+Dil değiştirmenin JavaScript'te metin sözlüğü yerine CSS ile yapılması bilinçli bir tercih: JavaScript çalışmasa bile sayfa Türkçe olarak eksiksiz görünür ve arama motorları iki dildeki içeriği de okuyabilir.
+
+## Yerelde çalıştırma
+
+```bash
+python -m http.server 8000
+```
+
+Sonra tarayıcıda http://localhost:8000 adresini aç. (Ya da `index.html` dosyasına çift tıkla; bu sitede modül kullanılmadığı için doğrudan da açılır.)
+
+## Yayın
+
+`main` dalına yapılan her gönderim GitHub Pages tarafından otomatik yayınlanır. Repo adı `ozkurtselcuk.github.io` olduğu için site kullanıcı adının kök adresinde açılır.
+
+## İletişim
+
+- E-posta: selcukozkurt668@gmail.com
+- LinkedIn: https://www.linkedin.com/in/selcukozkurt/

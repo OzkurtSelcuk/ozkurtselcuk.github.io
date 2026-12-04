@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Selçuk Özkurt — Junior Backend Developer</title>
   <meta name="description" content="Selçuk Özkurt: Node.js, TypeScript ve PostgreSQL ile backend geliştirme. Projeler: BlindTrade, Nereyiz.">
+  <meta name="author" content="Selçuk Özkurt">
+  <meta name="theme-color" content="#0d1117">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Selçuk Özkurt — Junior Backend Developer">
+  <meta property="og:description" content="Node.js, TypeScript ve PostgreSQL ile kuralları sunucuda çalışan uygulamalar. Projeler: BlindTrade, Nereyiz.">
+  <meta property="og:image" content="https://ozkurtselcuk.github.io/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,6 +20,7 @@
   <header class="top">
     <a class="logo" href="#">selcuk<span>.</span>ozkurt</a>
     <nav>
+      <a href="#deneyim"><span data-l="tr">Deneyim</span><span data-l="en">Experience</span></a>
       <a href="#projeler"><span data-l="tr">Projeler</span><span data-l="en">Projects</span></a>
       <a href="#yetenekler"><span data-l="tr">Yetenekler</span><span data-l="en">Skills</span></a>
       <a href="#iletisim"><span data-l="tr">İletişim</span><span data-l="en">Contact</span></a>
@@ -123,6 +132,11 @@
             <span data-l="tr">Coğrafya quiz sitesi: süre dolmadan ülkeleri, başkentleri ve bayrakları yaz; günlük meydan okuma ve ortak sıralamalar. Türkçe ve İngilizce.</span>
             <span data-l="en">A geography quiz site: type countries, capitals and flags before time runs out, with a daily challenge and shared leaderboards. Turkish and English.</span>
           </p>
+          <ol class="flow" aria-label="Skor akışı / Score flow">
+            <li><code>start_run</code><span data-l="tr">Sunucu oyun kaydı açar, saati başlatır</span><span data-l="en">Server opens a game record and starts the clock</span></li>
+            <li><code>finish_run</code><span data-l="tr">Skor gelir; süreyi sunucu hesaplar, hızı kontrol eder</span><span data-l="en">Score arrives; the server computes the time and checks the speed</span></li>
+            <li><code>typing_best</code><span data-l="tr">Geçerliyse sıralamaya eklenir, oyuncu kimliği gizli kalır</span><span data-l="en">If valid it joins the leaderboard; player IDs stay hidden</span></li>
+          </ol>
           <ul class="points">
             <li>
               <span data-l="tr"><b>Hile koruması:</b> Skorlar tabloya doğrudan yazılamaz. Oyun başlarken PL/pgSQL fonksiyonu sunucuda bir kayıt açar ve süreyi sunucu ölçer; imkânsız hızlar reddedilir, dakikada en fazla 15 oyun başlatılabilir.</span>
@@ -169,25 +183,28 @@
     <!-- Yetenekler -->
     <section id="yetenekler">
       <h2><span data-l="tr">Yetenekler</span><span data-l="en">Skills</span></h2>
-      <div class="skills">
-        <div>
+      <div class="skill-rows">
+        <div class="skill-row">
+          <h3><span data-l="tr">Diller</span><span data-l="en">Languages</span></h3>
+          <ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Java</li><li>C#</li></ul>
+        </div>
+        <div class="skill-row">
           <h3>Backend</h3>
+          <ul class="tags"><li>Node.js</li><li>Deno</li><li>REST API</li><li>PostgreSQL</li><li>PL/pgSQL</li><li>Supabase</li><li>.NET</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3><span data-l="tr">Konular</span><span data-l="en">Concepts</span></h3>
           <ul class="tags">
-            <li>Node.js</li><li>TypeScript</li><li>REST API</li><li>PostgreSQL / SQL</li><li>PL/pgSQL</li><li>Supabase (Auth, Edge Functions, RLS)</li><li>JWT</li>
+            <li><span data-l="tr">Kimlik doğrulama (JWT, OAuth)</span><span data-l="en">Authentication (JWT, OAuth)</span></li>
+            <li><span data-l="tr">Row Level Security</span><span data-l="en">Row Level Security</span></li>
+            <li><span data-l="tr">Sunucu tarafı doğrulama</span><span data-l="en">Server-side validation</span></li>
+            <li>Rate limiting</li>
+            <li><span data-l="tr">Veritabanı tasarımı</span><span data-l="en">Database design</span></li>
           </ul>
         </div>
-        <div>
-          <h3><span data-l="tr">Araçlar ve diğer</span><span data-l="en">Tools and more</span></h3>
-          <ul class="tags">
-            <li>JavaScript</li><li>HTML / CSS</li><li>Git &amp; GitHub</li><li><span data-l="tr">Otomatik test</span><span data-l="en">Automated testing</span></li><li>GitHub Pages</li>
-          </ul>
-        </div>
-        <div>
-          <h3><span data-l="tr">Tanıdık</span><span data-l="en">Familiar with</span></h3>
-          <ul class="tags">
-            <li>Java <span class="muted"><span data-l="tr">(ders)</span><span data-l="en">(coursework)</span></span></li>
-            <li>C# / .NET <span class="muted"><span data-l="tr">(staj)</span><span data-l="en">(internship)</span></span></li>
-          </ul>
+        <div class="skill-row">
+          <h3><span data-l="tr">Araçlar</span><span data-l="en">Tools</span></h3>
+          <ul class="tags"><li>Git &amp; GitHub</li><li><span data-l="tr">Otomatik test</span><span data-l="en">Automated testing</span></li><li>Vercel</li><li>GitHub Pages</li><li>HTML / CSS</li></ul>
         </div>
       </div>
     </section>
@@ -208,7 +225,7 @@
   </main>
 
   <footer>
-    <p>© 2026 Selçuk Özkurt</p>
+    <p>© 2026 Selçuk Özkurt · <span data-l="tr">Sade HTML, CSS ve JavaScript ile yazıldı.</span><span data-l="en">Built with plain HTML, CSS and JavaScript.</span> <a href="https://github.com/OzkurtSelcuk/ozkurtselcuk.github.io" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source</span></a></p>
   </footer>
 
   <script src="script.js"></script>
