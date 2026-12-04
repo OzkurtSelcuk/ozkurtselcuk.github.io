@@ -2,7 +2,7 @@
 
 Junior backend geliştirici olarak kişisel portfolyo sitem. Projelerimi, deneyimimi ve iletişim bilgilerimi tek sayfada toplar.
 
-🌐 **Canlı:** https://selcukozkurt.vercel.app/ · English: https://selcukozkurt.vercel.app/?lang=en
+🌐 **Canlı:** https://selcukozkurt.vercel.app/
 
 ![Önizleme](img/og.png)
 
