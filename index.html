@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selçuk Özkurt — Junior Backend Developer</title>
+  <meta name="description" content="Selçuk Özkurt: Node.js, TypeScript ve PostgreSQL ile backend geliştirme. Projeler: BlindTrade, Nereyiz.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top">
+    <a class="logo" href="#">selcuk<span>.</span>ozkurt</a>
+    <nav>
+      <a href="#projeler"><span data-l="tr">Projeler</span><span data-l="en">Projects</span></a>
+      <a href="#yetenekler"><span data-l="tr">Yetenekler</span><span data-l="en">Skills</span></a>
+      <a href="#iletisim"><span data-l="tr">İletişim</span><span data-l="en">Contact</span></a>
+      <button id="lang-btn" class="lang-btn" type="button" aria-label="Dil / Language">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Giriş -->
+    <section class="hero">
+      <p class="eyebrow">Junior Backend Developer</p>
+      <h1>Selçuk Özkurt</h1>
+      <p class="lead">
+        <span data-l="tr">İstemciye güvenmeyen, kuralları sunucuda çalışan uygulamalar geliştiriyorum. Node.js, TypeScript ve PostgreSQL ile çalışıyorum. İki projem de canlıda, herkes kullanabiliyor.</span>
+        <span data-l="en">I build applications where the rules run on the server, not in the browser. I work with Node.js, TypeScript and PostgreSQL. Both of my projects are live and open to everyone.</span>
+      </p>
+      <div class="hero-links">
+        <a class="btn primary" href="#projeler"><span data-l="tr">Projelerime bak</span><span data-l="en">See my projects</span></a>
+        <a class="btn" href="https://github.com/OzkurtSelcuk" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/selcukozkurt/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#iletisim"><span data-l="tr">İletişim</span><span data-l="en">Contact</span></a>
+      </div>
+    </section>
+
+    <!-- Hakkımda -->
+    <section class="about" id="hakkimda">
+      <h2><span data-l="tr">Hakkımda</span><span data-l="en">About</span></h2>
+      <p>
+        <span data-l="tr">Pamukkale Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Backend geliştirmeye odaklanıyorum: API tasarımı, veritabanı modelleme, kimlik doğrulama ve hileye karşı sunucu tarafı doğrulama ilgimi en çok çeken konular. Mersin'deyim; junior backend ve part-time pozisyonlar için yerinde, hibrit ya da uzaktan çalışmaya açığım.</span>
+        <span data-l="en">I'm a final-year Computer Engineering student at Pamukkale University, focused on backend development: API design, database modelling, authentication and server-side validation are the topics I enjoy most. I'm based in Mersin, Türkiye, and open to on-site, hybrid or remote junior backend and part-time roles.</span>
+      </p>
+      <p class="ai-note">
+        <span data-l="tr">Projelerimi yapay zekâ araçlarıyla birlikte geliştiriyorum. Odağım, sistemin nasıl ve neden böyle çalıştığını anlamak: veri modeli, güvenlik kuralları ve testler.</span>
+        <span data-l="en">I build my projects together with AI tools. My focus is understanding how and why the system works the way it does: the data model, the security rules and the tests.</span>
+      </p>
+    </section>
+
+    <!-- Deneyim -->
+    <section id="deneyim">
+      <h2><span data-l="tr">Deneyim</span><span data-l="en">Experience</span></h2>
+      <ol class="timeline">
+        <li>
+          <p class="when"><span data-l="tr">Haz 2026 – Ağu 2026</span><span data-l="en">Jun 2026 – Aug 2026</span></p>
+          <h3><span data-l="tr">Stajyer</span><span data-l="en">Intern</span> · Senato Proje Yönetimi</h3>
+          <p class="where"><span data-l="tr">Adana · Ofiste</span><span data-l="en">Adana, Türkiye · On-site</span></p>
+        </li>
+        <li>
+          <p class="when"><span data-l="tr">Tem 2025 – Ağu 2025</span><span data-l="en">Jul 2025 – Aug 2025</span></p>
+          <h3><span data-l="tr">IT Stajyeri</span><span data-l="en">IT Intern</span> · Berdan Civata B.C.</h3>
+          <p class="where"><span data-l="tr">Tarsus, Mersin · Ofiste</span><span data-l="en">Tarsus, Mersin, Türkiye · On-site</span></p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Projeler -->
+    <section id="projeler">
+      <h2><span data-l="tr">Projeler</span><span data-l="en">Projects</span></h2>
+
+      <article class="project">
+        <a class="shot" href="https://ozkurtselcuk.github.io/blindtrade/" target="_blank" rel="noopener">
+          <img src="img/blindtrade.png" alt="BlindTrade ekran görüntüsü" loading="lazy" width="1280" height="800">
+        </a>
+        <div class="project-body">
+          <h3>BlindTrade</h3>
+          <p class="summary">
+            <span data-l="tr">Kripto grafikleri için sade dilde teknik analiz aracı ve gerçek geçmiş grafiklerde sanal parayla kaldıraçlı işlem oyunu.</span>
+            <span data-l="en">A plain-language technical analysis tool for crypto charts, plus a leveraged trading game played on real historical charts with virtual money.</span>
+          </p>
+          <ul class="points">
+            <li>
+              <span data-l="tr"><b>Kurallar sunucuda:</b> Oyun motoru bir Supabase Edge Function'da (TypeScript, Deno) çalışır. Gelecekteki mumlar tarayıcıya hiç gönderilmez, skor sunucuda hesaplanır, bu yüzden hile yapılamaz.</span>
+              <span data-l="en"><b>Server-side rules:</b> the game engine runs in a Supabase Edge Function (TypeScript, Deno). Future candles never reach the browser and scores are computed on the server, so they can't be faked.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Kimlik doğrulama:</b> Google ve GitHub ile giriş; her istek sunucuda JWT ile doğrulanır.</span>
+              <span data-l="en"><b>Authentication:</b> Google and GitHub sign-in; every request is verified on the server with a JWT.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Günlük meydan okuma:</b> Herkes aynı 5 grafiği oynar, kişi başı tek hak; günlük ve tüm zamanlar sıralaması.</span>
+              <span data-l="en"><b>Daily challenge:</b> everyone plays the same 5 charts, one attempt per person, with daily and all-time leaderboards.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>46 otomatik test:</b> Tasfiye, stop/hedef, fiyat boşluğu ve işlem ücreti hesapları test ediliyor.</span>
+              <span data-l="en"><b>46 automated tests</b> covering liquidation, stop/target, price gaps and trading fees.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>KVKK:</b> Gizlilik sayfası ve oyuncunun tüm verisini silen "Hesabımı sil".</span>
+              <span data-l="en"><b>Privacy (KVKK):</b> privacy page and a "delete my account" option that removes all player data.</span>
+            </li>
+          </ul>
+          <ul class="tags">
+            <li>TypeScript</li><li>Deno</li><li>Supabase</li><li>PostgreSQL</li><li>JWT</li><li>Node.js (test)</li><li>Binance API</li>
+          </ul>
+          <div class="links">
+            <a href="https://ozkurtselcuk.github.io/blindtrade/" target="_blank" rel="noopener"><span data-l="tr">Canlı site</span><span data-l="en">Live site</span> ↗</a>
+            <a href="https://ozkurtselcuk.github.io/blindtrade/oyun/" target="_blank" rel="noopener"><span data-l="tr">Oyun</span><span data-l="en">Game</span> ↗</a>
+            <a href="https://github.com/OzkurtSelcuk/blindtrade" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source code</span> ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <a class="shot" href="https://ozkurtselcuk.github.io/nereyiz/" target="_blank" rel="noopener">
+          <img src="img/nereyiz.png" alt="Nereyiz ekran görüntüsü" loading="lazy" width="1280" height="800">
+        </a>
+        <div class="project-body">
+          <h3>Nereyiz?</h3>
+          <p class="summary">
+            <span data-l="tr">Coğrafya quiz sitesi: süre dolmadan ülkeleri, başkentleri ve bayrakları yaz; günlük meydan okuma ve ortak sıralamalar. Türkçe ve İngilizce.</span>
+            <span data-l="en">A geography quiz site: type countries, capitals and flags before time runs out, with a daily challenge and shared leaderboards. Turkish and English.</span>
+          </p>
+          <ul class="points">
+            <li>
+              <span data-l="tr"><b>Hile koruması:</b> Skorlar tabloya doğrudan yazılamaz. Oyun başlarken PL/pgSQL fonksiyonu sunucuda bir kayıt açar ve süreyi sunucu ölçer; imkânsız hızlar reddedilir, dakikada en fazla 15 oyun başlatılabilir.</span>
+              <span data-l="en"><b>Anti-cheat:</b> scores can't be written to the table directly. A PL/pgSQL function opens a game record on start and the server measures the time; impossible speeds are rejected and starts are rate-limited to 15 per minute.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Veritabanı güvenliği:</b> Row Level Security, sütun bazlı yetkiler ve oyuncu kimliğini dışarı vermeyen görünümler (view).</span>
+              <span data-l="en"><b>Database security:</b> Row Level Security, column-level grants and views that never expose player IDs.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Günlük meydan okuma:</b> Tohumlu rastgele sayı üreteciyle herkese aynı sorular; veritabanında tekil kısıtla oyuncu başına günde tek skor.</span>
+              <span data-l="en"><b>Daily challenge:</b> a seeded random generator gives everyone the same questions; a unique constraint allows one score per player per day.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Cevap eşleştirme:</b> Türkçe karakterleri ve yazım farklarını normalize eden, "Nijer / Nijerya" gibi önek çakışmalarını çözen arama.</span>
+              <span data-l="en"><b>Answer matching:</b> normalises Turkish characters and spelling variants, and resolves prefix clashes like "Niger / Nigeria".</span>
+            </li>
+          </ul>
+          <ul class="tags">
+            <li>PostgreSQL</li><li>PL/pgSQL</li><li>Supabase</li><li>REST (PostgREST)</li><li>JavaScript</li><li>Leaflet</li>
+          </ul>
+          <div class="links">
+            <a href="https://ozkurtselcuk.github.io/nereyiz/" target="_blank" rel="noopener"><span data-l="tr">Canlı site</span><span data-l="en">Live site</span> ↗</a>
+            <a href="https://github.com/OzkurtSelcuk/nereyiz" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source code</span> ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project upcoming">
+        <div class="project-body">
+          <p class="badge"><span data-l="tr">Geliştiriliyor</span><span data-l="en">In progress</span></p>
+          <h3><span data-l="tr">Nereyiz Skor API'si</span><span data-l="en">Nereyiz Score API</span></h3>
+          <p class="summary">
+            <span data-l="tr">Nereyiz'in skor sistemini hazır servis yerine kendi sunucumla yeniden yazıyorum: REST endpoint'leri, PostgreSQL, istek doğrulama, hız sınırı, otomatik testler ve Docker.</span>
+            <span data-l="en">Rebuilding Nereyiz's scoring system on my own server instead of a hosted service: REST endpoints, PostgreSQL, request validation, rate limiting, automated tests and Docker.</span>
+          </p>
+          <ul class="tags">
+            <li>Node.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Docker</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Yetenekler -->
+    <section id="yetenekler">
+      <h2><span data-l="tr">Yetenekler</span><span data-l="en">Skills</span></h2>
+      <div class="skills">
+        <div>
+          <h3>Backend</h3>
+          <ul class="tags">
+            <li>Node.js</li><li>TypeScript</li><li>REST API</li><li>PostgreSQL / SQL</li><li>PL/pgSQL</li><li>Supabase (Auth, Edge Functions, RLS)</li><li>JWT</li>
+          </ul>
+        </div>
+        <div>
+          <h3><span data-l="tr">Araçlar ve diğer</span><span data-l="en">Tools and more</span></h3>
+          <ul class="tags">
+            <li>JavaScript</li><li>HTML / CSS</li><li>Git &amp; GitHub</li><li><span data-l="tr">Otomatik test</span><span data-l="en">Automated testing</span></li><li>GitHub Pages</li>
+          </ul>
+        </div>
+        <div>
+          <h3><span data-l="tr">Tanıdık</span><span data-l="en">Familiar with</span></h3>
+          <ul class="tags">
+            <li>Java <span class="muted"><span data-l="tr">(ders)</span><span data-l="en">(coursework)</span></span></li>
+            <li>C# / .NET <span class="muted"><span data-l="tr">(staj)</span><span data-l="en">(internship)</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim -->
+    <section id="iletisim" class="contact">
+      <h2><span data-l="tr">İletişim</span><span data-l="en">Contact</span></h2>
+      <p>
+        <span data-l="tr">Junior backend ve part-time pozisyonlar için konuşmaktan memnuniyet duyarım.</span>
+        <span data-l="en">I'd be happy to talk about junior backend and part-time positions.</span>
+      </p>
+      <div class="hero-links">
+        <a class="btn primary" href="mailto:selcukozkurt668@gmail.com">selcukozkurt668@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/selcukozkurt/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/OzkurtSelcuk" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Selçuk Özkurt</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
