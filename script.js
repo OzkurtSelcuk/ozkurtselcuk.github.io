@@ -26,4 +26,18 @@
   setLang(fromUrl === 'en' || fromUrl === 'tr' ? fromUrl : saved === 'en' ? 'en' : 'tr');
 
   btn.addEventListener('click', () => setLang(root.dataset.lang === 'tr' ? 'en' : 'tr'));
+
+  // E-posta adresini panoya kopyala
+  const copyBtn = document.getElementById('copy-email');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(copyBtn.dataset.email); } catch { return; }
+      copyBtn.querySelector('.copy-label').hidden = true;
+      copyBtn.querySelector('.copy-done').hidden = false;
+      setTimeout(() => {
+        copyBtn.querySelector('.copy-label').hidden = false;
+        copyBtn.querySelector('.copy-done').hidden = true;
+      }, 2000);
+    });
+  }
 })();
