@@ -173,11 +173,22 @@ footer a { color: var(--accent); }
 /* ---------- Yapay zekâ notu ve deneyim ---------- */
 .ai-note { margin-top: 14px !important; font-size: 15px !important; border-left: 3px solid var(--accent); padding-left: 14px; }
 .timeline { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
-.timeline li { position: relative; padding: 0 0 22px 22px; }
-.timeline li::before {
+.timeline > li { position: relative; padding: 0 0 22px 22px; }
+.timeline > li::before {
   content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px;
   border-radius: 50%; background: var(--accent); border: 2px solid var(--bg);
 }
 .timeline h3 { margin: 2px 0 2px; font-size: 18px; }
 .when { margin: 0; font: 13px var(--mono); color: var(--accent); }
 .where { margin: 0; color: var(--muted); font-size: 15px; }
+
+/* ---------- Deneyim ayrıntıları, eğitim ve sertifikalar ---------- */
+.timeline .points { margin: 10px 0 12px; list-style: disc; }
+.timeline .tags { margin-bottom: 0; }
+.edu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.edu-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+.edu-card h3 { margin: 2px 0 6px; font-size: 17px; }
+.cert-list { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+.cert-list li { margin-bottom: 4px; }
+.cert-list li::marker { color: var(--accent); }
+@media (max-width: 820px) { .edu-grid { grid-template-columns: 1fr; } }

@@ -9,7 +9,8 @@ Junior backend geliştirici olarak kişisel portfolyo sitem. Projelerimi, deneyi
 ## İçerik
 
 - **Projeler:** [BlindTrade](https://github.com/OzkurtSelcuk/blindtrade) (sunucuda çalışan oyun motoru, kimlik doğrulama, 46 test) ve [Nereyiz?](https://github.com/OzkurtSelcuk/nereyiz) (sunucuda süre ölçen hile koruması, günlük meydan okuma)
-- **Deneyim:** stajlar
+- **Deneyim:** stajlar (veri mühendisliği ve .NET backend)
+- **Eğitim ve sertifikalar:** üniversite, sertifikalar ve yabancı diller
 - **Yetenekler:** diller, backend, konular ve araçlar
 - **İki dil:** Türkçe / English. Sağ üstteki düğmeyle ya da adrese `?lang=en` ekleyerek değişir; seçim tarayıcıda hatırlanır.
 
