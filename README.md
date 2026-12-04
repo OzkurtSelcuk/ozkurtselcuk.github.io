@@ -22,8 +22,8 @@ Junior backend geliştirici olarak kişisel portfolyo sitem. Projelerimi, deneyi
 |---|---|
 | `index.html` | Sayfanın tamamı. Her metnin Türkçe ve İngilizcesi yan yana durur (`data-l="tr"` / `data-l="en"`). |
 | `style.css` | Görünüm. Seçili dilde olmayan metinleri CSS gizler; mobil uyumlu. |
-| `script.js` | Dil seçimi (adres parametresi → kayıtlı tercih → Türkçe). |
-| `img/` | Proje ekran görüntüleri, paylaşım önizleme görseli (`og.png`) ve sekme simgesi. |
+| `script.js` | Dil seçimi (adres parametresi → kayıtlı tercih → Türkçe), kaydırırken belirme animasyonu ve e-posta kopyalama. |
+| `img/` | Fotoğraf, proje ekran görüntüleri (WebP), paylaşım önizleme görseli (`og.png`) ve sekme simgesi. |
 
 Dil değiştirmenin JavaScript'te metin sözlüğü yerine CSS ile yapılması bilinçli bir tercih: JavaScript çalışmasa bile sayfa Türkçe olarak eksiksiz görünür ve arama motorları iki dildeki içeriği de okuyabilir.
 

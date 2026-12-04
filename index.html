@@ -21,7 +21,7 @@
   <meta property="og:image" content="https://selcukozkurt.vercel.app/img/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -39,6 +39,8 @@
   <main>
     <!-- Giriş -->
     <section class="hero">
+      <div class="hero-grid">
+      <div class="hero-text">
       <p class="eyebrow">Junior Backend Developer</p>
       <h1>Selçuk Özkurt</h1>
       <p class="lead">
@@ -51,6 +53,15 @@
         <a class="btn" href="https://www.linkedin.com/in/selcukozkurt/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="#iletisim"><span data-l="tr">İletişim</span><span data-l="en">Contact</span></a>
       </div>
+      </div>
+      <img class="avatar" src="img/photo.webp" alt="Selçuk Özkurt" width="320" height="320">
+      </div>
+      <ul class="stats">
+        <li><b>2</b><span data-l="tr">staj</span><span data-l="en">internships</span></li>
+        <li><b>2</b><span data-l="tr">canlı proje</span><span data-l="en">live projects</span></li>
+        <li><b>46</b><span data-l="tr">otomatik test</span><span data-l="en">automated tests</span></li>
+        <li><b>B2</b><span data-l="tr">İngilizce</span><span data-l="en">English</span></li>
+      </ul>
     </section>
 
     <!-- Hakkımda -->
@@ -113,36 +124,33 @@
     <section id="projeler">
       <h2><span data-l="tr">Projeler</span><span data-l="en">Projects</span></h2>
 
+      <div class="project-grid">
       <article class="project">
         <a class="shot" href="https://ozkurtselcuk.github.io/blindtrade/" target="_blank" rel="noopener">
-          <img src="img/blindtrade.png" alt="BlindTrade ekran görüntüsü" loading="lazy" width="1280" height="800">
+          <img src="img/blindtrade.webp" alt="BlindTrade: göstergelerin sade dilde açıklandığı kripto grafiği" loading="lazy" width="1600" height="1000">
         </a>
         <div class="project-body">
           <h3>BlindTrade</h3>
           <p class="summary">
-            <span data-l="tr">Kripto grafikleri için sade dilde teknik analiz aracı ve gerçek geçmiş grafiklerde sanal parayla kaldıraçlı işlem oyunu.</span>
-            <span data-l="en">A plain-language technical analysis tool for crypto charts, plus a leveraged trading game played on real historical charts with virtual money.</span>
+            <span data-l="tr">Kripto grafikleri için sade dilde teknik analiz ve gerçek geçmiş grafiklerde sanal parayla işlem oyunu.</span>
+            <span data-l="en">Plain-language technical analysis for crypto charts, plus a trading game on real historical charts with virtual money.</span>
           </p>
           <ul class="points">
             <li>
-              <span data-l="tr"><b>Kurallar sunucuda:</b> Oyun motoru bir Supabase Edge Function'da (TypeScript, Deno) çalışır. Gelecekteki mumlar tarayıcıya hiç gönderilmez, skor sunucuda hesaplanır, bu yüzden hile yapılamaz.</span>
-              <span data-l="en"><b>Server-side rules:</b> the game engine runs in a Supabase Edge Function (TypeScript, Deno). Future candles never reach the browser and scores are computed on the server, so they can't be faked.</span>
+              <span data-l="tr"><b>Kurallar sunucuda:</b> Oyun motoru Edge Function'da çalışır; gelecek mumlar tarayıcıya gitmez, skor sunucuda hesaplanır.</span>
+              <span data-l="en"><b>Server-side rules:</b> the game engine runs in an Edge Function; future candles never reach the browser and scores are computed on the server.</span>
             </li>
             <li>
-              <span data-l="tr"><b>Kimlik doğrulama:</b> Google ve GitHub ile giriş; her istek sunucuda JWT ile doğrulanır.</span>
-              <span data-l="en"><b>Authentication:</b> Google and GitHub sign-in; every request is verified on the server with a JWT.</span>
+              <span data-l="tr"><b>Kimlik doğrulama:</b> Google / GitHub ile giriş, her istekte JWT doğrulaması.</span>
+              <span data-l="en"><b>Authentication:</b> Google / GitHub sign-in, JWT verified on every request.</span>
             </li>
             <li>
-              <span data-l="tr"><b>Günlük meydan okuma:</b> Herkes aynı 5 grafiği oynar, kişi başı tek hak; günlük ve tüm zamanlar sıralaması.</span>
-              <span data-l="en"><b>Daily challenge:</b> everyone plays the same 5 charts, one attempt per person, with daily and all-time leaderboards.</span>
+              <span data-l="tr"><b>46 otomatik test:</b> tasfiye, stop/hedef, fiyat boşluğu ve işlem ücreti.</span>
+              <span data-l="en"><b>46 automated tests:</b> liquidation, stop/target, price gaps and fees.</span>
             </li>
             <li>
-              <span data-l="tr"><b>46 otomatik test:</b> Tasfiye, stop/hedef, fiyat boşluğu ve işlem ücreti hesapları test ediliyor.</span>
-              <span data-l="en"><b>46 automated tests</b> covering liquidation, stop/target, price gaps and trading fees.</span>
-            </li>
-            <li>
-              <span data-l="tr"><b>KVKK:</b> Gizlilik sayfası ve oyuncunun tüm verisini silen "Hesabımı sil".</span>
-              <span data-l="en"><b>Privacy (KVKK):</b> privacy page and a "delete my account" option that removes all player data.</span>
+              <span data-l="tr"><b>Günlük meydan okuma</b> ve verileri silen "Hesabımı sil" (KVKK).</span>
+              <span data-l="en"><b>Daily challenge</b> and a "delete my account" option that erases all data (KVKK).</span>
             </li>
           </ul>
           <ul class="tags">
@@ -158,35 +166,31 @@
 
       <article class="project">
         <a class="shot" href="https://ozkurtselcuk.github.io/nereyiz/" target="_blank" rel="noopener">
-          <img src="img/nereyiz.png" alt="Nereyiz ekran görüntüsü" loading="lazy" width="1280" height="800">
+          <img src="img/nereyiz.webp" alt="Nereyiz: Avrupa ülkelerini yazma oyunu, bilinen ülkeler haritada yeşil" loading="lazy" width="1600" height="1000">
         </a>
         <div class="project-body">
           <h3>Nereyiz?</h3>
           <p class="summary">
-            <span data-l="tr">Coğrafya quiz sitesi: süre dolmadan ülkeleri, başkentleri ve bayrakları yaz; günlük meydan okuma ve ortak sıralamalar. Türkçe ve İngilizce.</span>
-            <span data-l="en">A geography quiz site: type countries, capitals and flags before time runs out, with a daily challenge and shared leaderboards. Turkish and English.</span>
+            <span data-l="tr">Coğrafya quiz sitesi: süre dolmadan ülkeleri, başkentleri ve bayrakları yaz. Ortak sıralamalar, Türkçe ve İngilizce.</span>
+            <span data-l="en">A geography quiz: type countries, capitals and flags before time runs out. Shared leaderboards, Turkish and English.</span>
           </p>
           <ol class="flow" aria-label="Skor akışı / Score flow">
-            <li><code>start_run</code><span data-l="tr">Sunucu oyun kaydı açar, saati başlatır</span><span data-l="en">Server opens a game record and starts the clock</span></li>
-            <li><code>finish_run</code><span data-l="tr">Skor gelir; süreyi sunucu hesaplar, hızı kontrol eder</span><span data-l="en">Score arrives; the server computes the time and checks the speed</span></li>
-            <li><code>typing_best</code><span data-l="tr">Geçerliyse sıralamaya eklenir, oyuncu kimliği gizli kalır</span><span data-l="en">If valid it joins the leaderboard; player IDs stay hidden</span></li>
+            <li><code>start_run</code><span data-l="tr">Sunucu kaydı açar, saati başlatır</span><span data-l="en">Server opens a record, starts the clock</span></li>
+            <li><code>finish_run</code><span data-l="tr">Süreyi sunucu hesaplar, hızı kontrol eder</span><span data-l="en">Server computes the time, checks the speed</span></li>
+            <li><code>typing_best</code><span data-l="tr">Geçerliyse sıralamaya girer</span><span data-l="en">If valid, it joins the leaderboard</span></li>
           </ol>
           <ul class="points">
             <li>
-              <span data-l="tr"><b>Hile koruması:</b> Skorlar tabloya doğrudan yazılamaz. Oyun başlarken PL/pgSQL fonksiyonu sunucuda bir kayıt açar ve süreyi sunucu ölçer; imkânsız hızlar reddedilir, dakikada en fazla 15 oyun başlatılabilir.</span>
-              <span data-l="en"><b>Anti-cheat:</b> scores can't be written to the table directly. A PL/pgSQL function opens a game record on start and the server measures the time; impossible speeds are rejected and starts are rate-limited to 15 per minute.</span>
+              <span data-l="tr"><b>Hile koruması:</b> Süreyi sunucu ölçer; imkânsız hızlar reddedilir, dakikada en fazla 15 oyun.</span>
+              <span data-l="en"><b>Anti-cheat:</b> the server measures time; impossible speeds are rejected, max 15 games per minute.</span>
             </li>
             <li>
-              <span data-l="tr"><b>Veritabanı güvenliği:</b> Row Level Security, sütun bazlı yetkiler ve oyuncu kimliğini dışarı vermeyen görünümler (view).</span>
-              <span data-l="en"><b>Database security:</b> Row Level Security, column-level grants and views that never expose player IDs.</span>
+              <span data-l="tr"><b>Veritabanı güvenliği:</b> Row Level Security ve oyuncu kimliğini gizleyen view'lar.</span>
+              <span data-l="en"><b>Database security:</b> Row Level Security and views that hide player IDs.</span>
             </li>
             <li>
-              <span data-l="tr"><b>Günlük meydan okuma:</b> Tohumlu rastgele sayı üreteciyle herkese aynı sorular; veritabanında tekil kısıtla oyuncu başına günde tek skor.</span>
-              <span data-l="en"><b>Daily challenge:</b> a seeded random generator gives everyone the same questions; a unique constraint allows one score per player per day.</span>
-            </li>
-            <li>
-              <span data-l="tr"><b>Cevap eşleştirme:</b> Türkçe karakterleri ve yazım farklarını normalize eden, "Nijer / Nijerya" gibi önek çakışmalarını çözen arama.</span>
-              <span data-l="en"><b>Answer matching:</b> normalises Turkish characters and spelling variants, and resolves prefix clashes like "Niger / Nigeria".</span>
+              <span data-l="tr"><b>Günlük meydan okuma:</b> tohumlu rastgelelikle herkese aynı sorular, günde tek skor.</span>
+              <span data-l="en"><b>Daily challenge:</b> seeded randomness gives everyone the same questions, one score per day.</span>
             </li>
           </ul>
           <ul class="tags">
@@ -198,6 +202,7 @@
           </div>
         </div>
       </article>
+      </div>
 
       <article class="project upcoming">
         <div class="project-body">
@@ -319,6 +324,6 @@
     <p>© 2026 Selçuk Özkurt · <span data-l="tr">Sade HTML, CSS ve JavaScript ile yazıldı.</span><span data-l="en">Built with plain HTML, CSS and JavaScript.</span> <a href="https://github.com/OzkurtSelcuk/ozkurtselcuk.github.io" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source</span></a></p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
