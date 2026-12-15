@@ -165,19 +165,10 @@
             <span data-l="tr">Coğrafya quiz sitesi: süre dolmadan ülkeleri, başkentleri ve bayrakları yaz. Ortak sıralamalar, Türkçe ve İngilizce.</span>
             <span data-l="en">A geography quiz: type countries, capitals and flags before time runs out. Shared leaderboards, Turkish and English.</span>
           </p>
-          <ol class="flow" aria-label="Skor akışı / Score flow">
-            <li><code>start_run</code><span data-l="tr">Sunucu kaydı açar, saati başlatır</span><span data-l="en">Server opens a record, starts the clock</span></li>
-            <li><code>finish_run</code><span data-l="tr">Süreyi sunucu hesaplar, hızı kontrol eder</span><span data-l="en">Server computes the time, checks the speed</span></li>
-            <li><code>typing_best</code><span data-l="tr">Geçerliyse sıralamaya girer</span><span data-l="en">If valid, it joins the leaderboard</span></li>
-          </ol>
           <ul class="points">
             <li>
-              <span data-l="tr"><b>Hile koruması:</b> Süreyi sunucu ölçer; imkânsız hızlar reddedilir, dakikada en fazla 15 oyun.</span>
-              <span data-l="en"><b>Anti-cheat:</b> the server measures time; impossible speeds are rejected, max 15 games per minute.</span>
-            </li>
-            <li>
-              <span data-l="tr"><b>Veritabanı güvenliği:</b> Row Level Security ve oyuncu kimliğini gizleyen view'lar.</span>
-              <span data-l="en"><b>Database security:</b> Row Level Security and views that hide player IDs.</span>
+              <span data-l="tr"><b>Skorlar:</b> kendi yazdığım Nereyiz Skor API'sine gönderiliyor (aşağıda); süreyi sunucu ölçüyor.</span>
+              <span data-l="en"><b>Scores:</b> sent to the Nereyiz Score API I wrote (below); the server measures the time.</span>
             </li>
             <li>
               <span data-l="tr"><b>Günlük meydan okuma:</b> tohumlu rastgelelikle herkese aynı sorular, günde tek skor.</span>
@@ -185,7 +176,7 @@
             </li>
           </ul>
           <ul class="tags">
-            <li>PostgreSQL</li><li>PL/pgSQL</li><li>Supabase</li><li>REST (PostgREST)</li><li>JavaScript</li><li>Leaflet</li>
+            <li>JavaScript</li><li>Leaflet</li><li>REST API</li>
           </ul>
           <div class="links">
             <a href="https://ozkurtselcuk.github.io/nereyiz/" target="_blank" rel="noopener"><span data-l="tr">Canlı site</span><span data-l="en">Live site</span> ↗</a>
@@ -195,18 +186,37 @@
       </article>
       </div>
 
-      <article class="project upcoming">
+      <article class="project">
         <div class="project-body">
-          <p class="badge"><span data-l="tr">Geliştiriliyor</span><span data-l="en">In progress</span></p>
           <h3><span data-l="tr">Nereyiz Skor API'si</span><span data-l="en">Nereyiz Score API</span></h3>
           <p class="summary">
-            <span data-l="tr">Nereyiz'in skor sistemini hazır servis yerine kendi yazdığım bir API'ye taşıyorum. Oyunun süresini sunucu ölçüyor; aynı anda gönderilen isteklerde bile bir oyun yalnızca bir kez bitirilebiliyor. Kurallar 55 otomatik testle deneniyor. Sırada canlıya alma ve oyunu bu API'ye bağlama var.</span>
-            <span data-l="en">Moving Nereyiz's scoring system from a hosted service to an API I wrote myself. The server measures how long each game takes, and a game can only be finished once, even when requests arrive at the same moment. The rules are checked by 55 automated tests. Next: deploying it and connecting the game.</span>
+            <span data-l="tr">Nereyiz'in skorlarını kaydeden ve sıralamalarını veren REST API. Oyunun skor sistemini hazır bir servisten bu API'ye taşıdım; oyun artık canlıda bunu kullanıyor.</span>
+            <span data-l="en">A REST API that stores Nereyiz scores and serves its leaderboards. I moved the game's scoring from a hosted service to this API, and the live game now uses it.</span>
           </p>
+          <ol class="flow" aria-label="Skor akışı / Score flow">
+            <li><code>POST /runs</code><span data-l="tr">Sunucu kaydı açar, saati başlatır</span><span data-l="en">Server opens a record, starts the clock</span></li>
+            <li><code>/finish</code><span data-l="tr">Süreyi sunucu hesaplar, kuralları kontrol eder</span><span data-l="en">Server computes the time, checks the rules</span></li>
+            <li><code>/leaderboards</code><span data-l="tr">Her oyuncunun en iyi skoru listelenir</span><span data-l="en">Each player's best score is listed</span></li>
+          </ol>
+          <ul class="points">
+            <li>
+              <span data-l="tr"><b>Hile koruması:</b> imkânsız hızlar reddedilir, dakikada en fazla 15 oyun, günlük oyun günde bir kez.</span>
+              <span data-l="en"><b>Anti-cheat:</b> impossible speeds are rejected, max 15 games per minute, the daily game once a day.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Aynı anda gelen istekler:</b> bir oyun yalnızca bir kez bitirilebilir; kural veritabanı seviyesinde korunuyor.</span>
+              <span data-l="en"><b>Concurrent requests:</b> a game can only be finished once; the rule is enforced in the database.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Testler:</b> 57 otomatik test; gerçek PostgreSQL ile entegrasyon testleri, süre kuralları için sahte saat.</span>
+              <span data-l="en"><b>Tests:</b> 57 automated tests; integration tests against real PostgreSQL, a fake clock for time rules.</span>
+            </li>
+          </ul>
           <ul class="tags">
-            <li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>PostgreSQL</li><li>xUnit</li><li>Docker</li>
+            <li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>PostgreSQL</li><li>xUnit</li><li>Docker</li><li>Render</li>
           </ul>
           <div class="links">
+            <a href="https://ozkurtselcuk.github.io/nereyiz/" target="_blank" rel="noopener"><span data-l="tr">Oyunda dene</span><span data-l="en">Try it in the game</span> ↗</a>
             <a href="https://github.com/OzkurtSelcuk/nereyiz-api" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source code</span> ↗</a>
           </div>
         </div>
