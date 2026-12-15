@@ -200,12 +200,15 @@
           <p class="badge"><span data-l="tr">Geliştiriliyor</span><span data-l="en">In progress</span></p>
           <h3><span data-l="tr">Nereyiz Skor API'si</span><span data-l="en">Nereyiz Score API</span></h3>
           <p class="summary">
-            <span data-l="tr">Nereyiz'in skor sistemini hazır servis yerine kendi sunucumla yeniden yazıyorum: REST endpoint'leri, PostgreSQL, istek doğrulama, hız sınırı, otomatik testler ve Docker.</span>
-            <span data-l="en">Rebuilding Nereyiz's scoring system on my own server instead of a hosted service: REST endpoints, PostgreSQL, request validation, rate limiting, automated tests and Docker.</span>
+            <span data-l="tr">Nereyiz'in skor sistemini hazır servis yerine kendi yazdığım bir API'ye taşıyorum. Oyunun süresini sunucu ölçüyor; aynı anda gönderilen isteklerde bile bir oyun yalnızca bir kez bitirilebiliyor. Kurallar 55 otomatik testle deneniyor. Sırada canlıya alma ve oyunu bu API'ye bağlama var.</span>
+            <span data-l="en">Moving Nereyiz's scoring system from a hosted service to an API I wrote myself. The server measures how long each game takes, and a game can only be finished once, even when requests arrive at the same moment. The rules are checked by 55 automated tests. Next: deploying it and connecting the game.</span>
           </p>
           <ul class="tags">
-            <li>Node.js</li><li>TypeScript</li><li>PostgreSQL</li><li>Docker</li>
+            <li>C#</li><li>ASP.NET Core</li><li>Entity Framework Core</li><li>PostgreSQL</li><li>xUnit</li><li>Docker</li>
           </ul>
+          <div class="links">
+            <a href="https://github.com/OzkurtSelcuk/nereyiz-api" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source code</span> ↗</a>
+          </div>
         </div>
       </article>
     </section>
