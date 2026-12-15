@@ -10,14 +10,14 @@
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Selçuk Özkurt — Junior Backend Developer</title>
-  <meta name="description" content="Selçuk Özkurt: Node.js, TypeScript, .NET ve PostgreSQL ile backend geliştirme. Projeler: BlindTrade, Nereyiz.">
+  <meta name="description" content="Selçuk Özkurt: Node.js, TypeScript, .NET ve PostgreSQL ile backend geliştirme. Projeler: BlindTrade, Nereyiz, ChatApp.">
   <meta name="author" content="Selçuk Özkurt">
   <link rel="canonical" href="https://selcukozkurt.vercel.app/">
   <meta property="og:url" content="https://selcukozkurt.vercel.app/">
   <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Selçuk Özkurt — Junior Backend Developer">
-  <meta property="og:description" content="Güvenli, test edilmiş API'ler ve sunucu uygulamaları geliştiriyorum. Projeler: BlindTrade, Nereyiz.">
+  <meta property="og:description" content="Güvenli, test edilmiş API'ler ve sunucu uygulamaları geliştiriyorum. Projeler: BlindTrade, Nereyiz, ChatApp.">
   <meta property="og:image" content="https://selcukozkurt.vercel.app/img/og.png?v=2">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -218,6 +218,38 @@
           <div class="links">
             <a href="https://ozkurtselcuk.github.io/nereyiz/" target="_blank" rel="noopener"><span data-l="tr">Oyunda dene</span><span data-l="en">Try it in the game</span> ↗</a>
             <a href="https://github.com/OzkurtSelcuk/nereyiz-api" target="_blank" rel="noopener"><span data-l="tr">Kaynak kod</span><span data-l="en">Source code</span> ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="project wide">
+        <a class="shot" href="https://chatapp-client-jlum.onrender.com/" target="_blank" rel="noopener">
+          <img src="img/chatapp.webp" alt="ChatApp: sohbet odaları, kişiler ve mesajların göründüğü sohbet ekranı" loading="lazy" width="1600" height="1000">
+        </a>
+        <div class="project-body">
+          <h3>ChatApp</h3>
+          <p class="summary">
+            <span data-l="tr">Gerçek zamanlı sohbet uygulaması: sohbet odaları, özel mesajlar, sesli odalar ve paylaşım akışı.</span>
+            <span data-l="en">A real-time chat app: chat rooms, direct messages, voice rooms and a shared feed.</span>
+          </p>
+          <ul class="points">
+            <li>
+              <span data-l="tr"><b>Gerçek zamanlı:</b> mesajlar, "yazıyor" göstergesi ve çevrimiçi durumu Socket.io ile anında görünür.</span>
+              <span data-l="en"><b>Real-time:</b> messages, typing indicators and online status update instantly over Socket.io.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Sesli odalar:</b> ses tarayıcılar arasında doğrudan (WebRTC) gider; sunucu yalnızca bağlantıyı kurmak için gereken mesajları aynı odadakilere iletir.</span>
+              <span data-l="en"><b>Voice rooms:</b> audio goes directly between browsers (WebRTC); the server only relays connection setup messages between people in the same room.</span>
+            </li>
+            <li>
+              <span data-l="tr"><b>Güvenlik:</b> her bağlantıda JWT kontrolü; kullanıcı adı istemciden değil token'dan alınır; bir mesajı yalnızca sahibi düzenleyip silebilir.</span>
+              <span data-l="en"><b>Security:</b> JWT checked on every connection; the username comes from the token, not the client; only the author can edit or delete a message.</span>
+            </li>
+          </ul>
+          <ul class="tags">
+            <li>React</li><li>Node.js</li><li>Express</li><li>Socket.io</li><li>WebRTC</li><li>PostgreSQL</li><li>JWT</li><li>Render</li>
+          </ul>
+          <div class="links">
+            <a href="https://chatapp-client-jlum.onrender.com/" target="_blank" rel="noopener"><span data-l="tr">Canlı site</span><span data-l="en">Live site</span> ↗</a>
           </div>
         </div>
       </article>

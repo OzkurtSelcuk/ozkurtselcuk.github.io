@@ -147,6 +147,9 @@ button.btn { font-family: var(--font); cursor: pointer; }
 .links a { color: var(--text); text-decoration: none; font-weight: 500; font-size: 14px; border-bottom: 1px solid var(--line-strong); padding-bottom: 1px; transition: border-color .15s; }
 .links a:hover { border-color: var(--text); }
 
+/* Tam genişlik kart: görsel solda, yazı sağda */
+.project.wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-top: 20px; }
+.project.wide .shot { border-bottom: 0; border-right: 1px solid var(--line); aspect-ratio: auto; }
 .project.upcoming { display: block; background: transparent; border-style: dashed; }
 .badge {
   display: inline-block; align-self: flex-start; margin: 0 0 10px; font-size: 12px; font-weight: 500;
@@ -217,7 +220,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
 @media (max-width: 820px) {
   .hero-grid { grid-template-columns: 1fr; gap: 28px; }
   .avatar { order: -1; width: 96px; height: 96px; }
-  .project-grid, .edu-grid, .contact-card { grid-template-columns: 1fr; }
+  .project-grid, .edu-grid, .contact-card, .project.wide { grid-template-columns: 1fr; }
+  .project.wide .shot { border-right: 0; border-bottom: 1px solid var(--line); aspect-ratio: 16 / 9; }
   .timeline > li, .skill-row { grid-template-columns: 1fr; }
   .timeline > li > .when { grid-column: 1; grid-row: auto; margin-bottom: 4px; }
   .timeline > li > * { grid-column: 1; }
